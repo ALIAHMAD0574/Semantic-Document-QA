@@ -1,0 +1,10 @@
+flask
+flask-cors
+faiss-cpu
+google-generativeai
+python-dotenv
+pypdf
+numpy
+werkzeug
+streamlit
+requests
